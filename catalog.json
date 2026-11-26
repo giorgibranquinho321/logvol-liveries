@@ -1,0 +1,360 @@
+{
+ "formato": 1,
+ "atualizado": "2026-11-26",
+ "base": "https://github.com/giorgibranquinho321/logvol-liveries/releases/download/v3/",
+ "classica": true,
+ "nota": "Liveries LOGVOL grátis para o MSFS 2024 (pintura v3 da Linha Aérea e Táxi Aéreo). O app LOGVOL só instala; para tirar, apague a pasta na Community.",
+ "liveries": [
+  {
+   "id": "logvol-pmdg-738-livery",
+   "aviao": "PMDG 737-800",
+   "estilo": "aurora",
+   "mat": "PS-LVB",
+   "versao": "3.0.0",
+   "bytes": 64342582,
+   "arquivo": "logvol-pmdg-738-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-738"
+   ],
+   "ordem": 1
+  },
+  {
+   "id": "logvol-pmdg-738bcf-livery",
+   "aviao": "PMDG 737-800BCF",
+   "estilo": "aurora",
+   "mat": "PS-LVC",
+   "versao": "3.0.0",
+   "bytes": 64391261,
+   "arquivo": "logvol-pmdg-738bcf-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-738"
+   ],
+   "ordem": 2
+  },
+  {
+   "id": "logvol-pmdg-77w-livery",
+   "aviao": "PMDG 777-300ER",
+   "estilo": "aurora",
+   "mat": "PS-LVW",
+   "versao": "3.0.0",
+   "bytes": 160828407,
+   "arquivo": "logvol-pmdg-77w-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-77w"
+   ],
+   "ordem": 3
+  },
+  {
+   "id": "logvol-pmdg-77f-livery",
+   "aviao": "PMDG 777F",
+   "estilo": "aurora",
+   "mat": "PS-LVF",
+   "versao": "3.0.0",
+   "bytes": 152027472,
+   "arquivo": "logvol-pmdg-77f-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-77f"
+   ],
+   "ordem": 4
+  },
+  {
+   "id": "logvol-fnx-a319-livery",
+   "aviao": "Fenix A319 (CFM)",
+   "estilo": "aurora",
+   "mat": "PS-LVD",
+   "versao": "3.0.0",
+   "bytes": 35198911,
+   "arquivo": "logvol-fnx-a319-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 5
+  },
+  {
+   "id": "logvol-fnx-a319-iae-livery",
+   "aviao": "Fenix A319 (IAE)",
+   "estilo": "aurora",
+   "mat": "PS-LVU",
+   "versao": "3.0.0",
+   "bytes": 35420732,
+   "arquivo": "logvol-fnx-a319-iae-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 6
+  },
+  {
+   "id": "logvol-fnx-a320-livery",
+   "aviao": "Fenix A320 (CFM)",
+   "estilo": "aurora",
+   "mat": "PS-LVA",
+   "versao": "3.0.0",
+   "bytes": 37333501,
+   "arquivo": "logvol-fnx-a320-livery.zip",
+   "precisa": [
+    "fnx-aircraft-320"
+   ],
+   "ordem": 7
+  },
+  {
+   "id": "logvol-fnx-a320-iae-livery",
+   "aviao": "Fenix A320 (IAE)",
+   "estilo": "aurora",
+   "mat": "PS-LVG",
+   "versao": "3.0.0",
+   "bytes": 37381341,
+   "arquivo": "logvol-fnx-a320-iae-livery.zip",
+   "precisa": [
+    "fnx-aircraft-320"
+   ],
+   "ordem": 8
+  },
+  {
+   "id": "logvol-fnx-a321-livery",
+   "aviao": "Fenix A321 (CFM)",
+   "estilo": "aurora",
+   "mat": "PS-LVR",
+   "versao": "3.0.0",
+   "bytes": 39750171,
+   "arquivo": "logvol-fnx-a321-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 9
+  },
+  {
+   "id": "logvol-fnx-a321-iae-livery",
+   "aviao": "Fenix A321 (IAE)",
+   "estilo": "aurora",
+   "mat": "PS-LVX",
+   "versao": "3.0.0",
+   "bytes": 47380286,
+   "arquivo": "logvol-fnx-a321-iae-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 10
+  },
+  {
+   "id": "logvol-inibuilds-a350-900-livery",
+   "aviao": "iniBuilds A350-900",
+   "estilo": "aurora",
+   "mat": "PS-LVP",
+   "versao": "3.0.0",
+   "bytes": 29209605,
+   "arquivo": "logvol-inibuilds-a350-900-livery.zip",
+   "precisa": [
+    "inibuilds-aircraft-a350"
+   ],
+   "ordem": 11
+  },
+  {
+   "id": "logvol-inibuilds-a350-1000-livery",
+   "aviao": "iniBuilds A350-1000",
+   "estilo": "aurora",
+   "mat": "PS-LVK",
+   "versao": "3.0.0",
+   "bytes": 32902556,
+   "arquivo": "logvol-inibuilds-a350-1000-livery.zip",
+   "precisa": [
+    "inibuilds-aircraft-a350"
+   ],
+   "ordem": 12
+  },
+  {
+   "id": "logvol-atr72-600-livery",
+   "aviao": "ATR 72-600",
+   "estilo": "aurora",
+   "mat": "PS-LVT",
+   "versao": "3.0.0",
+   "bytes": 23740005,
+   "arquivo": "logvol-atr72-600-livery.zip",
+   "precisa": [
+    "microsoft-aircraft-atr"
+   ],
+   "ordem": 13
+  },
+  {
+   "id": "logvol-pmdg-738-classica-livery",
+   "aviao": "PMDG 737-800",
+   "estilo": "classica",
+   "mat": "PS-LVB",
+   "versao": "3.0.0",
+   "bytes": 68786604,
+   "arquivo": "logvol-pmdg-738-classica-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-738"
+   ],
+   "ordem": 14
+  },
+  {
+   "id": "logvol-pmdg-738bcf-classica-livery",
+   "aviao": "PMDG 737-800BCF",
+   "estilo": "classica",
+   "mat": "PS-LVC",
+   "versao": "3.0.0",
+   "bytes": 69008028,
+   "arquivo": "logvol-pmdg-738bcf-classica-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-738"
+   ],
+   "ordem": 15
+  },
+  {
+   "id": "logvol-pmdg-77w-classica-livery",
+   "aviao": "PMDG 777-300ER",
+   "estilo": "classica",
+   "mat": "PS-LVW",
+   "versao": "3.0.0",
+   "bytes": 165996983,
+   "arquivo": "logvol-pmdg-77w-classica-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-77w"
+   ],
+   "ordem": 16
+  },
+  {
+   "id": "logvol-pmdg-77f-classica-livery",
+   "aviao": "PMDG 777F",
+   "estilo": "classica",
+   "mat": "PS-LVF",
+   "versao": "3.0.0",
+   "bytes": 156885385,
+   "arquivo": "logvol-pmdg-77f-classica-livery.zip",
+   "precisa": [
+    "pmdg-aircraft-77f"
+   ],
+   "ordem": 17
+  },
+  {
+   "id": "logvol-fnx-a319-classica-livery",
+   "aviao": "Fenix A319 (CFM)",
+   "estilo": "classica",
+   "mat": "PS-LVD",
+   "versao": "3.0.0",
+   "bytes": 36380882,
+   "arquivo": "logvol-fnx-a319-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 18
+  },
+  {
+   "id": "logvol-fnx-a319-iae-classica-livery",
+   "aviao": "Fenix A319 (IAE)",
+   "estilo": "classica",
+   "mat": "PS-LVU",
+   "versao": "3.0.0",
+   "bytes": 36692216,
+   "arquivo": "logvol-fnx-a319-iae-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 19
+  },
+  {
+   "id": "logvol-fnx-a320-classica-livery",
+   "aviao": "Fenix A320 (CFM)",
+   "estilo": "classica",
+   "mat": "PS-LVA",
+   "versao": "3.0.0",
+   "bytes": 40550324,
+   "arquivo": "logvol-fnx-a320-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-320"
+   ],
+   "ordem": 20
+  },
+  {
+   "id": "logvol-fnx-a320-iae-classica-livery",
+   "aviao": "Fenix A320 (IAE)",
+   "estilo": "classica",
+   "mat": "PS-LVG",
+   "versao": "3.0.0",
+   "bytes": 40573197,
+   "arquivo": "logvol-fnx-a320-iae-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-320"
+   ],
+   "ordem": 21
+  },
+  {
+   "id": "logvol-fnx-a321-classica-livery",
+   "aviao": "Fenix A321 (CFM)",
+   "estilo": "classica",
+   "mat": "PS-LVR",
+   "versao": "3.0.0",
+   "bytes": 45347071,
+   "arquivo": "logvol-fnx-a321-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 22
+  },
+  {
+   "id": "logvol-fnx-a321-iae-classica-livery",
+   "aviao": "Fenix A321 (IAE)",
+   "estilo": "classica",
+   "mat": "PS-LVX",
+   "versao": "3.0.0",
+   "bytes": 52608966,
+   "arquivo": "logvol-fnx-a321-iae-classica-livery.zip",
+   "precisa": [
+    "fnx-aircraft-319-321"
+   ],
+   "ordem": 23
+  },
+  {
+   "id": "logvol-inibuilds-a350-900-classica-livery",
+   "aviao": "iniBuilds A350-900",
+   "estilo": "classica",
+   "mat": "PS-LVP",
+   "versao": "3.0.0",
+   "bytes": 29965516,
+   "arquivo": "logvol-inibuilds-a350-900-classica-livery.zip",
+   "precisa": [
+    "inibuilds-aircraft-a350"
+   ],
+   "ordem": 24
+  },
+  {
+   "id": "logvol-inibuilds-a350-1000-classica-livery",
+   "aviao": "iniBuilds A350-1000",
+   "estilo": "classica",
+   "mat": "PS-LVK",
+   "versao": "3.0.0",
+   "bytes": 34448397,
+   "arquivo": "logvol-inibuilds-a350-1000-classica-livery.zip",
+   "precisa": [
+    "inibuilds-aircraft-a350"
+   ],
+   "ordem": 25
+  },
+  {
+   "id": "logvol-atr72-600-classica-livery",
+   "aviao": "ATR 72-600",
+   "estilo": "classica",
+   "mat": "PS-LVT",
+   "versao": "3.0.0",
+   "bytes": 25644787,
+   "arquivo": "logvol-atr72-600-classica-livery.zip",
+   "precisa": [
+    "microsoft-aircraft-atr"
+   ],
+   "ordem": 26
+  },
+  {
+   "id": "logvol-inibuilds-global-6000-livery",
+   "aviao": "iniBuilds Global 6000",
+   "estilo": "taxi",
+   "mat": "PS-LVE",
+   "versao": "1.0.0",
+   "bytes": 68593116,
+   "arquivo": "logvol-inibuilds-global-6000-livery.zip",
+   "precisa": [
+    "inibuilds-aircraft-glex"
+   ],
+   "ordem": 27
+  }
+ ]
+}
