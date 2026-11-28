@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-28",
  "base": "https://github.com/giorgibranquinho321/logvol-liveries/releases/download/v3/",
  "classica": true,
  "nota": "Liveries LOGVOL grátis para o MSFS 2024 (pintura v3 da Linha Aérea e Táxi Aéreo). O app LOGVOL só instala; para tirar, apague a pasta na Community.",
@@ -166,8 +166,8 @@
    "aviao": "ATR 72-600",
    "estilo": "aurora",
    "mat": "PS-LVT",
-   "versao": "3.0.0",
-   "bytes": 23740005,
+   "versao": "3.0.1",
+   "bytes": 24046709,
    "arquivo": "logvol-atr72-600-livery.zip",
    "precisa": [
     "microsoft-aircraft-atr"
@@ -335,8 +335,8 @@
    "aviao": "ATR 72-600",
    "estilo": "classica",
    "mat": "PS-LVT",
-   "versao": "3.0.0",
-   "bytes": 25644787,
+   "versao": "3.0.1",
+   "bytes": 25766226,
    "arquivo": "logvol-atr72-600-classica-livery.zip",
    "precisa": [
     "microsoft-aircraft-atr"
@@ -348,8 +348,8 @@
    "aviao": "iniBuilds Global 6000",
    "estilo": "taxi",
    "mat": "PS-LVE",
-   "versao": "1.0.0",
-   "bytes": 68593116,
+   "versao": "1.0.1",
+   "bytes": 68406486,
    "arquivo": "logvol-inibuilds-global-6000-livery.zip",
    "precisa": [
     "inibuilds-aircraft-glex"
@@ -361,8 +361,8 @@
    "aviao": "Black Square TBM 850",
    "estilo": "taxi",
    "mat": "PS-LVL",
-   "versao": "1.0.0",
-   "bytes": 20397901,
+   "versao": "1.0.1",
+   "bytes": 20274780,
    "arquivo": "logvol-bksq-tbm850-livery.zip",
    "precisa": [
     "bksq-aircraft-tbm850"
@@ -374,8 +374,8 @@
    "aviao": "Black Square Caravan Pro (4 modelos)",
    "estilo": "taxi",
    "mat": "PS-LVH",
-   "versao": "1.0.0",
-   "bytes": 68949900,
+   "versao": "1.0.1",
+   "bytes": 68433868,
    "arquivo": "logvol-bksq-caravanpro-livery.zip",
    "precisa": [
     "bksq-aircraft-caravanpro"
@@ -387,8 +387,8 @@
    "aviao": "Black Square Starship",
    "estilo": "taxi",
    "mat": "PS-LVO",
-   "versao": "1.0.0",
-   "bytes": 21022707,
+   "versao": "1.0.1",
+   "bytes": 20858264,
    "arquivo": "logvol-bksq-starship-livery.zip",
    "precisa": [
     "bksq-aircraft-starship"
@@ -400,8 +400,8 @@
    "aviao": "Black Square Piston Duke e Grand Duke",
    "estilo": "taxi",
    "mat": "PS-LVZ",
-   "versao": "1.0.0",
-   "bytes": 31094417,
+   "versao": "1.0.1",
+   "bytes": 30937546,
    "arquivo": "logvol-bksq-pistonduke-livery.zip",
    "precisa": [
     "bksq-aircraft-pistonduke"
@@ -413,8 +413,8 @@
    "aviao": "Black Square Turbine Duke",
    "estilo": "taxi",
    "mat": "PS-LVV",
-   "versao": "1.0.0",
-   "bytes": 28526114,
+   "versao": "1.0.1",
+   "bytes": 28433468,
    "arquivo": "logvol-bksq-turbineduke-livery.zip",
    "precisa": [
     "bksq-aircraft-turbineduke"
@@ -426,8 +426,8 @@
    "aviao": "A2A Aerostar 600",
    "estilo": "taxi",
    "mat": "PS-LVY",
-   "versao": "1.0.0",
-   "bytes": 80243743,
+   "versao": "1.0.1",
+   "bytes": 80305427,
    "arquivo": "logvol-a2a-aerostar600-livery.zip",
    "precisa": [
     "a2a-aircraft-aerostar600"
@@ -439,8 +439,8 @@
    "aviao": "FSReborn Phenom 300E",
    "estilo": "taxi",
    "mat": "PS-LVN",
-   "versao": "1.0.0",
-   "bytes": 79791788,
+   "versao": "1.0.1",
+   "bytes": 79773379,
    "arquivo": "logvol-fsreborn-phenom300e-livery.zip",
    "precisa": [
     "fsreborn-aircraft-phenom300e"
@@ -452,8 +452,8 @@
    "aviao": "Skyward Citation Sovereign+",
    "estilo": "taxi",
    "mat": "PS-LVS",
-   "versao": "1.0.0",
-   "bytes": 78558082,
+   "versao": "1.0.1",
+   "bytes": 78203062,
    "arquivo": "logvol-skyward-c680-livery.zip",
    "precisa": [
     "orbx-aircraft-citation-c680"
@@ -465,8 +465,8 @@
    "aviao": "PMDG 737-800 BBJ2",
    "estilo": "taxi",
    "mat": "PS-LVJ",
-   "versao": "1.0.0",
-   "bytes": 32628992,
+   "versao": "1.0.1",
+   "bytes": 32708771,
    "arquivo": "logvol-pmdg-bbj2-livery.zip",
    "precisa": [
     "pmdg-aircraft-738"
